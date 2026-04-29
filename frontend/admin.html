@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin — Ulaş Çetin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+
+    <div class="bg-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+
+    <!-- Login -->
+    <div class="login-screen" id="loginScreen">
+        <form class="login-card" id="loginForm" autocomplete="on">
+            <a href="/" class="login-logo" aria-label="Back to portfolio">
+                <img src="/assets/logo.png" alt="Ulaş Çetin Logo" class="logo logo-lg">
+            </a>
+            <h1 class="login-title">Admin <span class="accent">Panel</span></h1>
+            <p class="login-sub">Sign in to view contact messages.</p>
+            <div class="form-field">
+                <input type="text" id="username" placeholder="Username" autocomplete="username" required>
+            </div>
+            <div class="form-field">
+                <input type="password" id="password" placeholder="Password" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-large" id="loginBtn">Sign In</button>
+            <p class="login-error" id="loginError" role="alert" aria-live="assertive"></p>
+        </form>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="admin-shell hidden" id="adminShell" aria-hidden="true">
+        <header class="admin-header">
+            <div class="admin-header-inner">
+                <div class="admin-brand">
+                    <a href="/" aria-label="Back to portfolio">
+                        <img src="/assets/logo.png" alt="Ulaş Çetin Logo" class="logo">
+                    </a>
+                    <div>
+                        <h1 class="admin-logo">Admin <span class="accent">Panel</span></h1>
+                        <p class="admin-sub">Contact messages from the portfolio site</p>
+                    </div>
+                </div>
+                <div class="admin-actions">
+                    <button class="btn btn-ghost" id="refreshBtn">Refresh</button>
+                    <button class="btn btn-ghost" id="logoutBtn">Sign Out</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <div class="stats-row">
+                <div class="stat-card">
+                    <span class="stat-label">Total</span>
+                    <span class="stat-value" id="statTotal">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Unread</span>
+                    <span class="stat-value" id="statUnread">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Today</span>
+                    <span class="stat-value" id="statToday">0</span>
+                </div>
+            </div>
+
+            <div class="messages-panel">
+                <div class="panel-header">
+                    <h2>Messages</h2>
+                    <input type="search" id="searchInput" placeholder="Search by name, email, subject...">
+                </div>
+                <div class="messages-list" id="messagesList">
+                    <p class="empty-state">Loading...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

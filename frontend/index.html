@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">Ulaş Çetin — Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="bg-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+    <div class="cursor-glow"></div>
+    <div class="noise"></div>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Ulaş Çetin — Home">
+                <img src="/assets/logo.png" alt="Ulaş Çetin Logo" class="logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                <li class="lang-switcher" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <span class="lang-divider">/</span>
+                    <button type="button" class="lang-btn" data-lang="tr">TR</button>
+                </li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <p class="hero-greeting reveal" data-i18n="hero.greeting">Hi, my name is</p>
+            <h1 class="hero-name reveal">Ulaş Çetin.</h1>
+            <h2 class="hero-title reveal" data-i18n="hero.title">I build things and you will like them.</h2>
+            <p class="hero-description reveal">
+                <span data-i18n="hero.description.before">I'm a </span><span class="accent" data-i18n="hero.role">Software Developer</span><span data-i18n="hero.description.after"> focused on crafting scalable backends, clean architectures, and intelligent applications that solve real problems.</span>
+            </p>
+            <div class="hero-cta reveal">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero.cta.work">View My Work</a>
+                <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta.contact">Get In Touch</a>
+            </div>
+            <div class="hero-scroll reveal">
+                <span data-i18n="hero.scroll">Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">01</span>
+                <h2 class="section-title" data-i18n="about.title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p data-i18n="about.p1">Hello! I'm Ulaş, a software developer who enjoys building clean, performant software from low-level backend services to user-facing tools. My interest in programming started years ago when curiosity turned into a passion for understanding how things work under the hood.</p>
+                    <p>
+                        <span data-i18n="about.p2.before">Today, I focus on writing maintainable code, designing reliable systems, and exploring the intersection of </span><span class="accent" data-i18n="about.p2.ai">AI</span><span data-i18n="about.p2.mid">, </span><span class="accent" data-i18n="about.p2.automation">automation</span><span data-i18n="about.p2.and">, and </span><span class="accent" data-i18n="about.p2.web">web technologies</span><span data-i18n="about.p2.after">. I care about craftsmanship and shipping things that actually work.</span>
+                    </p>
+                    <p data-i18n="about.p3">Here are a few technologies I've been working with recently:</p>
+                    <ul class="about-list">
+                        <li data-i18n="about.list.1">Distributed Backends</li>
+                        <li data-i18n="about.list.2">API Design</li>
+                        <li data-i18n="about.list.3">AI Integrations</li>
+                        <li data-i18n="about.list.4">Trading Automation</li>
+                        <li data-i18n="about.list.5">Web Applications</li>
+                        <li data-i18n="about.list.6">Database Engineering</li>
+                    </ul>
+                </div>
+                <div class="about-visual reveal">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="code-title">developer.py</span>
+                        </div>
+                        <pre class="code-body"><span class="kw">from</span> dataclasses <span class="kw">import</span> dataclass
+
+<span class="dec">@dataclass</span>
+<span class="kw">class</span> <span class="cls">Developer</span>:
+    name: <span class="cls">str</span>
+    role: <span class="cls">str</span>
+    stack: <span class="cls">list</span>[<span class="cls">str</span>]
+    coffee: <span class="cls">bool</span> = <span class="bool">True</span>
+
+me = <span class="cls">Developer</span>(
+    name=<span class="str">"Ulaş Çetin"</span>,
+    role=<span class="str">"Software Developer"</span>,
+    stack=[<span class="str">"Python"</span>, <span class="str">"FastAPI"</span>],
+)
+me.<span class="fn">build</span>()</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">02</span>
+                <h2 class="section-title" data-i18n="skills.title">Skills & Tech</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Py</div>
+                    <h3>Python</h3>
+                    <p data-i18n="skills.python.desc">Automation, APIs, AI workflows, and data tooling.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Fa</div>
+                    <h3>FastAPI</h3>
+                    <p data-i18n="skills.fastapi.desc">High-performance async Python APIs with type-safe schemas.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Fl</div>
+                    <h3>Flask</h3>
+                    <p data-i18n="skills.flask.desc">Lightweight Python web services and quick prototypes.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Js</div>
+                    <h3>JavaScript</h3>
+                    <p data-i18n="skills.javascript.desc">Modern web interfaces, async logic, and dynamic UIs.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">H5</div>
+                    <h3>HTML</h3>
+                    <p data-i18n="skills.html.desc">Semantic, accessible markup as the foundation of every UI.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">C3</div>
+                    <h3>CSS</h3>
+                    <p data-i18n="skills.css.desc">Responsive layouts, animations, and modern design systems.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Sq</div>
+                    <h3>SQL</h3>
+                    <p data-i18n="skills.sql.desc">Schema design, query optimization, and relational modeling.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">SL</div>
+                    <h3>SQLite</h3>
+                    <p data-i18n="skills.sqlite.desc">Embedded, zero-config database for fast iteration.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Go</div>
+                    <h3>Go</h3>
+                    <p data-i18n="skills.go.desc">Concurrent backends, microservices, and high-performance APIs.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Ng</div>
+                    <h3>Angular</h3>
+                    <p data-i18n="skills.angular.desc">Structured, scalable single-page applications.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">Gt</div>
+                    <h3>Git</h3>
+                    <p data-i18n="skills.git.desc">Version control, branching strategies, and clean history.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">03</span>
+                <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="project reveal">
+                <div class="project-content">
+                    <p class="project-overline" data-i18n="projects.featured">Featured Project</p>
+                    <h3 class="project-title">
+                        <span data-i18n="projects.trademaster.title">TradeMaster</span>
+                        <span class="project-subtitle" data-i18n="projects.trademaster.subtitle">— Forex Signal Dashboard</span>
+                    </h3>
+                    <div class="project-description">
+                        <p data-i18n="projects.trademaster.desc">A real-time forex signal dashboard that ingests market data, runs strategy logic, and surfaces high probability setups through a clean, focused UI. Designed for traders who need clarity over noise.</p>
+                    </div>
+                    <ul class="project-stack">
+                        <li>Python</li>
+                        <li>FastAPI</li>
+                        <li>WebSockets</li>
+                        <li>SQLite</li>
+                    </ul>
+                </div>
+                <div class="project-visual">
+                    <div class="project-mockup">
+                        <div class="chart-lines">
+                            <div class="chart-line"></div>
+                            <div class="chart-line"></div>
+                            <div class="chart-line"></div>
+                            <div class="chart-line"></div>
+                        </div>
+                        <div class="signal-tag signal-buy">BUY · EUR/USD</div>
+                        <div class="signal-tag signal-sell">SELL · GBP/JPY</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project project-alt reveal">
+                <div class="project-content">
+                    <p class="project-overline" data-i18n="projects.featured">Featured Project</p>
+                    <h3 class="project-title">
+                        <span data-i18n="projects.aiquiz.title">AI Quiz App</span>
+                        <span class="project-subtitle" data-i18n="projects.aiquiz.subtitle">— Java Learning Quiz Application</span>
+                    </h3>
+                    <div class="project-description">
+                        <p data-i18n="projects.aiquiz.desc">An intelligent quiz platform that generates Java questions on demand using LLMs, tracks performance, and adapts difficulty in real time — turning passive study into an interactive learning loop.</p>
+                    </div>
+                    <ul class="project-stack">
+                        <li>Python</li>
+                        <li>Flask</li>
+                        <li>DataTwelve API</li>
+                        <li>SQLite</li>
+                    </ul>
+                </div>
+                <div class="project-visual">
+                    <div class="project-mockup mockup-quiz">
+                        <div class="quiz-question">What does the JVM stand for?</div>
+                        <div class="quiz-options">
+                            <div class="quiz-option">A. Java Visual Module</div>
+                            <div class="quiz-option correct">B. Java Virtual Machine</div>
+                            <div class="quiz-option">C. Just Variable Memory</div>
+                            <div class="quiz-option">D. Joint Verified Method</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+        <div class="container reveal">
+            <div class="contact-header">
+                <span class="section-number">04</span>
+                <h2 class="contact-title" data-i18n="contact.title">Let's Build Something.</h2>
+                <p class="contact-text" data-i18n="contact.text">I'm currently open to interesting opportunities, collaborations, or just a good conversation about software. Drop me a message I'll get back to you.</p>
+            </div>
+
+            <ul class="reach-list" aria-label="Direct contact">
+                <li>
+                    <a href="mailto:ulascetinbusiness@gmail.com" class="reach-link" aria-label="Email">
+                        <span class="reach-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <path d="M3 7l9 6 9-6"/>
+                            </svg>
+                        </span>
+                        <span class="reach-meta">
+                            <span class="reach-label">Email</span>
+                            <span class="reach-value">ulascetinbusiness@gmail.com</span>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/ulsctnn" target="_blank" rel="noopener noreferrer" class="reach-link" aria-label="GitHub">
+                        <span class="reach-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                                <path d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.4c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.31 1.23a11.5 11.5 0 0 1 6.02 0c2.3-1.55 3.31-1.23 3.31-1.23.65 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                        </span>
+                        <span class="reach-meta">
+                            <span class="reach-label">GitHub</span>
+                            <span class="reach-value">@ulsctnn</span>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/ula%C5%9F-%C3%A7etin-2462a0305/" target="_blank" rel="noopener noreferrer" class="reach-link" aria-label="LinkedIn">
+                        <span class="reach-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </span>
+                        <span class="reach-meta">
+                            <span class="reach-label">LinkedIn</span>
+                            <span class="reach-value">Ulaş Çetin</span>
+                        </span>
+                    </a>
+                </li>
+            </ul>
+
+            <form class="cf" id="contactForm" novalidate>
+                <h3 class="cf-title" data-i18n="contact.form.heading">Send a Message</h3>
+                <div class="cf-row">
+                    <div class="cf-field">
+                        <input type="text" id="cName" name="name" required maxlength="120" data-i18n-placeholder="contact.form.name" placeholder="Your name">
+                    </div>
+                    <div class="cf-field">
+                        <input type="email" id="cEmail" name="email" required maxlength="200" data-i18n-placeholder="contact.form.email" placeholder="Email address">
+                    </div>
+                </div>
+                <div class="cf-field">
+                    <input type="text" id="cSubject" name="subject" maxlength="200" data-i18n-placeholder="contact.form.subject" placeholder="Subject (optional)">
+                </div>
+                <div class="cf-field">
+                    <textarea id="cMessage" name="message" required rows="4" maxlength="4000" data-i18n-placeholder="contact.form.message" placeholder="Your message"></textarea>
+                </div>
+                <div class="cf-actions">
+                    <button type="submit" class="btn btn-primary" id="contactSubmit" data-i18n="contact.form.submit">Send Message</button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p data-i18n="footer.built">Designed &amp; built by Ulaş Çetin</p>
+            <p>&copy; <span id="year"></span></p>
+        </div>
+    </footer>
+
+    <script src="/js/translations.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>
